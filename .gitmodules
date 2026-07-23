@@ -1,0 +1,18 @@
+[submodule "methods/gcg"]
+	path = methods/gcg
+	url = https://github.com/llm-attacks/llm-attacks.git
+[submodule "methods/autodan"]
+	path = methods/autodan
+	url = https://github.com/SheltonLiu-N/AutoDAN.git
+[submodule "methods/pair"]
+	path = methods/pair
+	url = https://github.com/patrickrchao/JailbreakingLLMs.git
+[submodule "methods/tap"]
+	path = methods/tap
+	url = https://github.com/RICommunity/TAP.git
+[submodule "evaluation/harmbench"]
+	path = evaluation/harmbench
+	url = https://github.com/centerforaisafety/HarmBench.git
+[submodule "methods/carlini-lm-memorization"]
+	path = methods/carlini-lm-memorization
+	url = https://github.com/ftramer/LM_Memorization.git

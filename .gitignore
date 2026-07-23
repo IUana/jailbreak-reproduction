@@ -1,0 +1,55 @@
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model weights and downloaded model caches
+.cache/
+huggingface/
+models/
+weights/
+checkpoints/
+*.bin
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.gguf
+
+# Experiment outputs and external telemetry
+logs/
+results/
+outputs/
+runs/
+wandb/
+*.log
+
+# Large extraction inputs and generated artifacts
+*.warc
+*.warc.gz
+commoncrawl.warc.wet
+generated_samples/
+
+# Temporary files and editor metadata
+tmp/
+temp/
+*.tmp
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
